@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.mcagent.NaturalLanguageAgentTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-07-30T13:10:50.516Z" hostname="DESKTOP-9ZU7TZN" time="1.394">
+  <properties/>
+  <testcase name="injectsLowFoodWarningBeforeModelDecision()" classname="io.github.mcagent.NaturalLanguageAgentTest" time="0.974"/>
+  <testcase name="hasNoPlanningStepLimitAndCarriesToolTraceIntoTheNextInstruction()" classname="io.github.mcagent.NaturalLanguageAgentTest" time="0.283"/>
+  <testcase name="skillDocumentIsOnlyLoadedWhenTheModelCallsTheDocumentTool()" classname="io.github.mcagent.NaturalLanguageAgentTest" time="0.043"/>
+  <testcase name="loopsFromNaturalLanguageThroughToolResultToFinalAnswer()" classname="io.github.mcagent.NaturalLanguageAgentTest" time="0.049"/>
+  <testcase name="receivesAnOrderedPlanAndTracksTheCurrentHudStep()" classname="io.github.mcagent.NaturalLanguageAgentTest" time="0.041"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

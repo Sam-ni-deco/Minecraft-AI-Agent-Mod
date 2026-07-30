@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.mcagent.BaritonePathfinderTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-07-30T13:10:50.242Z" hostname="DESKTOP-9ZU7TZN" time="0.272">
+  <properties/>
+  <testcase name="returnsUsefulSegmentForDistantGoal()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.138"/>
+  <testcase name="routesAroundAJumpBlockedByLowCeiling()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.005"/>
+  <testcase name="avoidsUnsupportedCliffBlocks()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.002"/>
+  <testcase name="completesAtReachableNeighborWhenExactTargetIsSolid()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.001"/>
+  <testcase name="includesAOneBlockStepUpMovement()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.004"/>
+  <testcase name="avoidsHazardousPassableBlocksSuchAsPowderSnow()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.001"/>
+  <testcase name="descendsOneToThreeBlocksButNotFour()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.1"/>
+  <testcase name="routesAroundAWallInsteadOfWalkingInAStraightLine()" classname="io.github.mcagent.BaritonePathfinderTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.mcagent.AgentConnectionConfigTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-07-30T13:10:49.414Z" hostname="DESKTOP-9ZU7TZN" time="0.694">
+  <properties/>
+  <testcase name="newConfigurationAllowsNormalInteractionsByDefault(Path)" classname="io.github.mcagent.AgentConnectionConfigTest" time="0.614"/>
+  <testcase name="legacyMovementConfigurationIsMigratedOnce(Path)" classname="io.github.mcagent.AgentConnectionConfigTest" time="0.031"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

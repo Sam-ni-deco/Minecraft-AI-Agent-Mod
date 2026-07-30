@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.mcagent.AgentRuntimeTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-07-30T13:10:50.112Z" hostname="DESKTOP-9ZU7TZN" time="0.129">
+  <properties/>
+  <testcase name="refusesToCraftAWorkstationWhenOneIsAlreadyNearby()" classname="io.github.mcagent.AgentRuntimeTest" time="0.035"/>
+  <testcase name="findBlockSupportsSpecificAndAllBlockModes()" classname="io.github.mcagent.AgentRuntimeTest" time="0.018"/>
+  <testcase name="highestPermissionAlsoExecutesAtomicMineAndPlaceSkills()" classname="io.github.mcagent.AgentRuntimeTest" time="0.009"/>
+  <testcase name="managesHotbarThroughAtomicInventorySkill()" classname="io.github.mcagent.AgentRuntimeTest" time="0.005"/>
+  <testcase name="interactRejectsUndocumentedActionAliases()" classname="io.github.mcagent.AgentRuntimeTest" time="0.006"/>
+  <testcase name="miningAndPlacementAreNormalInteractions()" classname="io.github.mcagent.AgentRuntimeTest" time="0.006"/>
+  <testcase name="blockedMiningReturnsObstructionDetailsForReplanning()" classname="io.github.mcagent.AgentRuntimeTest" time="0.003"/>
+  <testcase name="movementPermissionCannotMineOrPlaceBlocks()" classname="io.github.mcagent.AgentRuntimeTest" time="0.001"/>
+  <testcase name="interactAcceptsHeldConsumeAction()" classname="io.github.mcagent.AgentRuntimeTest" time="0.004"/>
+  <testcase name="interactionPermissionExecutesCraftAndSmeltSkills()" classname="io.github.mcagent.AgentRuntimeTest" time="0.006"/>
+  <testcase name="validatesRoutesAndExecutesAsyncSkill()" classname="io.github.mcagent.AgentRuntimeTest" time="0.011"/>
+  <testcase name="rejectsInvalidArgumentsBeforeExecution()" classname="io.github.mcagent.AgentRuntimeTest" time="0.005"/>
+  <testcase name="searchesDroppedItemsWithoutNavigatingOrPickingThemUp()" classname="io.github.mcagent.AgentRuntimeTest" time="0.004"/>
+  <testcase name="movementPermissionDoesNotAllowInteraction()" classname="io.github.mcagent.AgentRuntimeTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
